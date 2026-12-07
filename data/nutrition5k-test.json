@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "dish_1559233627",
+    "kcal": 64.919998,
+    "mass": 12.0,
+    "protein": 4.44,
+    "carbs": 0.168,
+    "fat": 5.04,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "bacon",
+        "grams": 12.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1559233627/rgb.png"
+  },
+  {
+    "id": "dish_1561663541",
+    "kcal": 124.32,
+    "mass": 112.0,
+    "protein": 2.912,
+    "carbs": 25.76,
+    "fat": 1.008,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "brown rice",
+        "grams": 112.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1561663541/rgb.png"
+  },
+  {
+    "id": "dish_1558114145",
+    "kcal": 57.27,
+    "mass": 83.0,
+    "protein": 0.581,
+    "carbs": 14.940001,
+    "fat": 0.166,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "grapes",
+        "grams": 83.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558114145/rgb.png"
+  },
+  {
+    "id": "dish_1559844458",
+    "kcal": 55.889999,
+    "mass": 81.0,
+    "protein": 0.567,
+    "carbs": 14.580001,
+    "fat": 0.162,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "grapes",
+        "grams": 81.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1559844458/rgb.png"
+  },
+  {
+    "id": "dish_1558718680",
+    "kcal": 132.962997,
+    "mass": 23.0,
+    "protein": 5.152,
+    "carbs": 5.221,
+    "fat": 11.385,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "almonds",
+        "grams": 23.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558718680/rgb.png"
+  },
+  {
+    "id": "dish_1562617703",
+    "kcal": 179.630005,
+    "mass": 110.0,
+    "protein": 4.51,
+    "carbs": 26.950001,
+    "fat": 6.49,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "frozen yogurt",
+        "grams": 110.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562617703/rgb.png"
+  },
+  {
+    "id": "dish_1558461607",
+    "kcal": 87.629997,
+    "mass": 127.0,
+    "protein": 0.889,
+    "carbs": 22.860001,
+    "fat": 0.254,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "grapes",
+        "grams": 127.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558461607/rgb.png"
+  },
+  {
+    "id": "dish_1565020796",
+    "kcal": 90.599998,
+    "mass": 99.0,
+    "protein": 12.06,
+    "carbs": 0.749,
+    "fat": 3.542,
+    "count": 2,
+    "ingredients": [
+      {
+        "name": "egg whites",
+        "grams": 91.0
+      },
+      {
+        "name": "bacon",
+        "grams": 8.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565020796/rgb.png"
+  },
+  {
+    "id": "dish_1565811000",
+    "kcal": 342.850006,
+    "mass": 225.0,
+    "protein": 64.129997,
+    "carbs": 0.72,
+    "fat": 7.46,
+    "count": 2,
+    "ingredients": [
+      {
+        "name": "chicken",
+        "grams": 205.0
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 20.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565811000/rgb.png"
+  },
+  {
+    "id": "dish_1565117463",
+    "kcal": 435.312988,
+    "mass": 248.0,
+    "protein": 19.696001,
+    "carbs": 53.588001,
+    "fat": 15.939,
+    "count": 2,
+    "ingredients": [
+      {
+        "name": "caesar salad",
+        "grams": 101.0
+      },
+      {
+        "name": "cheese pizza",
+        "grams": 147.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565117463/rgb.png"
+  },
+  {
+    "id": "dish_1558373008",
+    "kcal": 251.558014,
+    "mass": 73.0,
+    "protein": 14.089001,
+    "carbs": 3.066,
+    "fat": 19.929001,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "sausage",
+        "grams": 73.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558373008/rgb.png"
+  },
+  {
+    "id": "dish_1559849412",
+    "kcal": 352.641022,
+    "mass": 61.0,
+    "protein": 13.664001,
+    "carbs": 13.847,
+    "fat": 30.195,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "almonds",
+        "grams": 61.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1559849412/rgb.png"
+  },
+  {
+    "id": "dish_1558546558",
+    "kcal": 254.364014,
+    "mass": 44.0,
+    "protein": 9.856,
+    "carbs": 9.988,
+    "fat": 21.780001,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "almonds",
+        "grams": 44.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558546558/rgb.png"
+  },
+  {
+    "id": "dish_1563389600",
+    "kcal": 451.428009,
+    "mass": 264.0,
+    "protein": 44.473999,
+    "carbs": 2.924,
+    "fat": 29.046,
+    "count": 2,
+    "ingredients": [
+      {
+        "name": "grilled chicken",
+        "grams": 194.0
+      },
+      {
+        "name": "cherry tomatoes",
+        "grams": 70.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563389600/rgb.png"
+  },
+  {
+    "id": "dish_1558376212",
+    "kcal": 300.612,
+    "mass": 52.0,
+    "protein": 11.648001,
+    "carbs": 11.804,
+    "fat": 25.74,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "almonds",
+        "grams": 52.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558376212/rgb.png"
+  },
+  {
+    "id": "dish_1563984140",
+    "kcal": 245.439987,
+    "mass": 472.0,
+    "protein": 47.200001,
+    "carbs": 3.304,
+    "fat": 0.944,
+    "count": 1,
+    "ingredients": [
+      {
+        "name": "egg whites",
+        "grams": 472.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563984140/rgb.png"
+  },
+  {
+    "id": "dish_1562099134",
+    "kcal": 271.641266,
+    "mass": 188.0,
+    "protein": 17.734715,
+    "carbs": 18.565031,
+    "fat": 14.042557,
+    "count": 22,
+    "ingredients": [
+      {
+        "name": "eggplant",
+        "grams": 2.538462
+      },
+      {
+        "name": "chicken thighs",
+        "grams": 50.76923
+      },
+      {
+        "name": "mushroom",
+        "grams": 2.538462
+      },
+      {
+        "name": "vinegar",
+        "grams": 2.845481
+      },
+      {
+        "name": "cherry tomatoes",
+        "grams": 5.690962
+      },
+      {
+        "name": "lime",
+        "grams": 0.71137
+      },
+      {
+        "name": "mixed greens",
+        "grams": 21.341108
+      },
+      {
+        "name": "spinach (cooked)",
+        "grams": 1.269231
+      },
+      {
+        "name": "garlic",
+        "grams": 0.253846
+      },
+      {
+        "name": "shallots",
+        "grams": 0.507692
+      },
+      {
+        "name": "lemon juice",
+        "grams": 0.063462
+      },
+      {
+        "name": "onions",
+        "grams": 2.845481
+      },
+      {
+        "name": "olive oil",
+        "grams": 6.054484
+      },
+      {
+        "name": "pepper",
+        "grams": 0.19263
+      },
+      {
+        "name": "quinoa",
+        "grams": 5.076923
+      },
+      {
+        "name": "wine",
+        "grams": 0.253846
+      },
+      {
+        "name": "carrot",
+        "grams": 23.659889
+      },
+      {
+        "name": "cheese pizza",
+        "grams": 37.0
+      },
+      {
+        "name": "salt",
+        "grams": 0.507871
+      },
+      {
+        "name": "lettuce",
+        "grams": 14.227406
+      },
+      {
+        "name": "cucumbers",
+        "grams": 7.113703
+      },
+      {
+        "name": "squash",
+        "grams": 2.538462
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562099134/rgb.png"
+  },
+  {
+    "id": "dish_1564588919",
+    "kcal": 335.944183,
+    "mass": 452.0,
+    "protein": 25.093241,
+    "carbs": 41.001797,
+    "fat": 7.606813,
+    "count": 7,
+    "ingredients": [
+      {
+        "name": "milk",
+        "grams": 46.582897
+      },
+      {
+        "name": "greek yogurt",
+        "grams": 43.503036
+      },
+      {
+        "name": "egg whites",
+        "grams": 156.0
+      },
+      {
+        "name": "blueberries",
+        "grams": 89.0
+      },
+      {
+        "name": "sweet potato",
+        "grams": 103.414635
+      },
+      {
+        "name": "olive oil",
+        "grams": 2.585366
+      },
+      {
+        "name": "chia seeds",
+        "grams": 10.914064
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1564588919/rgb.png"
+  },
+  {
+    "id": "dish_1563909550",
+    "kcal": 310.31958,
+    "mass": 273.0,
+    "protein": 8.625765,
+    "carbs": 44.664116,
+    "fat": 11.850177,
+    "count": 11,
+    "ingredients": [
+      {
+        "name": "cucumbers",
+        "grams": 6.692811
+      },
+      {
+        "name": "mustard",
+        "grams": 0.418301
+      },
+      {
+        "name": "mustard greens",
+        "grams": 8.366014
+      },
+      {
+        "name": "olive oil",
+        "grams": 8.86781
+      },
+      {
+        "name": "garlic",
+        "grams": 0.627451
+      },
+      {
+        "name": "green beans",
+        "grams": 84.825005
+      },
+      {
+        "name": "tomatoes",
+        "grams": 4.183007
+      },
+      {
+        "name": "salt",
+        "grams": 0.20915
+      },
+      {
+        "name": "fried rice",
+        "grams": 122.0
+      },
+      {
+        "name": "vinegar",
+        "grams": 3.346405
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 33.464054
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563909550/rgb.png"
+  },
+  {
+    "id": "dish_1565711498",
+    "kcal": 246.827271,
+    "mass": 229.0,
+    "protein": 16.580688,
+    "carbs": 10.568151,
+    "fat": 15.955486,
+    "count": 5,
+    "ingredients": [
+      {
+        "name": "salt",
+        "grams": 0.467405
+      },
+      {
+        "name": "pepper",
+        "grams": 0.116851
+      },
+      {
+        "name": "brussels sprouts",
+        "grams": 93.480934
+      },
+      {
+        "name": "scrambled eggs",
+        "grams": 134.0
+      },
+      {
+        "name": "olive oil",
+        "grams": 0.934809
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565711498/rgb.png"
+  },
+  {
+    "id": "dish_1563220987",
+    "kcal": 224.987503,
+    "mass": 110.0,
+    "protein": 22.457699,
+    "carbs": 4.072388,
+    "fat": 12.479591,
+    "count": 10,
+    "ingredients": [
+      {
+        "name": "olive oil",
+        "grams": 0.561941
+      },
+      {
+        "name": "arugula",
+        "grams": 2.809706
+      },
+      {
+        "name": "pork",
+        "grams": 84.291183
+      },
+      {
+        "name": "salt",
+        "grams": 0.140485
+      },
+      {
+        "name": "onions",
+        "grams": 3.933589
+      },
+      {
+        "name": "parsley",
+        "grams": 0.280971
+      },
+      {
+        "name": "zucchini",
+        "grams": 5.619412
+      },
+      {
+        "name": "rosemary",
+        "grams": 0.561941
+      },
+      {
+        "name": "garlic",
+        "grams": 0.561941
+      },
+      {
+        "name": "white rice",
+        "grams": 11.238825
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563220987/rgb.png"
+  },
+  {
+    "id": "dish_1565898128",
+    "kcal": 209.030762,
+    "mass": 134.0,
+    "protein": 24.271492,
+    "carbs": 6.154403,
+    "fat": 8.73466,
+    "count": 14,
+    "ingredients": [
+      {
+        "name": "shallots",
+        "grams": 2.915684
+      },
+      {
+        "name": "garlic",
+        "grams": 2.915684
+      },
+      {
+        "name": "salmon",
+        "grams": 97.189484
+      },
+      {
+        "name": "cilantro",
+        "grams": 0.971895
+      },
+      {
+        "name": "onions",
+        "grams": 1.94379
+      },
+      {
+        "name": "lime",
+        "grams": 0.121487
+      },
+      {
+        "name": "olive oil",
+        "grams": 0.728921
+      },
+      {
+        "name": "ginger",
+        "grams": 0.485947
+      },
+      {
+        "name": "jalapenos",
+        "grams": 0.971895
+      },
+      {
+        "name": "brown rice",
+        "grams": 19.437897
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 4.859474
+      },
+      {
+        "name": "salt",
+        "grams": 0.242974
+      },
+      {
+        "name": "lemon juice",
+        "grams": 0.971895
+      },
+      {
+        "name": "chili",
+        "grams": 0.242974
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565898128/rgb.png"
+  },
+  {
+    "id": "dish_1564686966",
+    "kcal": 153.204697,
+    "mass": 65.0,
+    "protein": 13.087502,
+    "carbs": 2.514239,
+    "fat": 10.102215,
+    "count": 9,
+    "ingredients": [
+      {
+        "name": "ketchup",
+        "grams": 2.419987
+      },
+      {
+        "name": "millet",
+        "grams": 6.792946
+      },
+      {
+        "name": "salt",
+        "grams": 0.084912
+      },
+      {
+        "name": "bell peppers",
+        "grams": 0.679295
+      },
+      {
+        "name": "olive oil",
+        "grams": 0.339647
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 1.698236
+      },
+      {
+        "name": "steak",
+        "grams": 50.947094
+      },
+      {
+        "name": "vinegar",
+        "grams": 0.339647
+      },
+      {
+        "name": "onions",
+        "grams": 1.698236
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1564686966/rgb.png"
+  },
+  {
+    "id": "dish_1562774159",
+    "kcal": 90.76355,
+    "mass": 129.0,
+    "protein": 1.955,
+    "carbs": 15.496128,
+    "fat": 3.002097,
+    "count": 7,
+    "ingredients": [
+      {
+        "name": "raspberries",
+        "grams": 2.580645
+      },
+      {
+        "name": "vinaigrette",
+        "grams": 2.580645
+      },
+      {
+        "name": "cantaloupe",
+        "grams": 52.0
+      },
+      {
+        "name": "granola",
+        "grams": 6.451612
+      },
+      {
+        "name": "blackberries",
+        "grams": 2.580645
+      },
+      {
+        "name": "mixed greens",
+        "grams": 25.80645
+      },
+      {
+        "name": "berries",
+        "grams": 37.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1562774159/rgb.png"
+  },
+  {
+    "id": "dish_1566502573",
+    "kcal": 821.510193,
+    "mass": 487.0,
+    "protein": 51.18927,
+    "carbs": 60.718185,
+    "fat": 43.20623,
+    "count": 28,
+    "ingredients": [
+      {
+        "name": "chive",
+        "grams": 0.039565
+      },
+      {
+        "name": "bok choy",
+        "grams": 14.892601
+      },
+      {
+        "name": "chicken",
+        "grams": 31.651831
+      },
+      {
+        "name": "white rice",
+        "grams": 14.892601
+      },
+      {
+        "name": "pork",
+        "grams": 104.248215
+      },
+      {
+        "name": "arugula",
+        "grams": 21.540388
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 38.438438
+      },
+      {
+        "name": "brown rice",
+        "grams": 3.165183
+      },
+      {
+        "name": "chard",
+        "grams": 0.791296
+      },
+      {
+        "name": "mustard",
+        "grams": 0.384384
+      },
+      {
+        "name": "olive oil",
+        "grams": 23.153881
+      },
+      {
+        "name": "garlic",
+        "grams": 4.265793
+      },
+      {
+        "name": "cucumbers",
+        "grams": 7.687688
+      },
+      {
+        "name": "sugar",
+        "grams": 11.169451
+      },
+      {
+        "name": "rosemary",
+        "grams": 0.039565
+      },
+      {
+        "name": "pepper",
+        "grams": 8.988471
+      },
+      {
+        "name": "sun dried tomatoes",
+        "grams": 3.075075
+      },
+      {
+        "name": "lemon juice",
+        "grams": 0.118694
+      },
+      {
+        "name": "mustard greens",
+        "grams": 21.540388
+      },
+      {
+        "name": "parsley",
+        "grams": 8.655721
+      },
+      {
+        "name": "vinegar",
+        "grams": 11.691231
+      },
+      {
+        "name": "corn on the cob",
+        "grams": 55.0
+      },
+      {
+        "name": "basil",
+        "grams": 0.039565
+      },
+      {
+        "name": "onions",
+        "grams": 4.612613
+      },
+      {
+        "name": "carrot",
+        "grams": 3.165183
+      },
+      {
+        "name": "soy sauce",
+        "grams": 5.957041
+      },
+      {
+        "name": "salt",
+        "grams": 1.633591
+      },
+      {
+        "name": "chickpeas",
+        "grams": 86.161552
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1566502573/rgb.png"
+  },
+  {
+    "id": "dish_1560368019",
+    "kcal": 436.965942,
+    "mass": 301.0,
+    "protein": 26.125687,
+    "carbs": 49.96254,
+    "fat": 21.659855,
+    "count": 11,
+    "ingredients": [
+      {
+        "name": "pizza",
+        "grams": 125.0
+      },
+      {
+        "name": "salt",
+        "grams": 0.595814
+      },
+      {
+        "name": "green onions",
+        "grams": 0.540117
+      },
+      {
+        "name": "onions",
+        "grams": 2.16047
+      },
+      {
+        "name": "olive oil",
+        "grams": 1.541019
+      },
+      {
+        "name": "country rice",
+        "grams": 10.802348
+      },
+      {
+        "name": "eggplant",
+        "grams": 46.07843
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 27.0
+      },
+      {
+        "name": "fish",
+        "grams": 54.011742
+      },
+      {
+        "name": "asparagus",
+        "grams": 33.0
+      },
+      {
+        "name": "garlic",
+        "grams": 0.270059
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1560368019/rgb.png"
+  },
+  {
+    "id": "dish_1565898402",
+    "kcal": 384.799225,
+    "mass": 229.0,
+    "protein": 39.424374,
+    "carbs": 9.462811,
+    "fat": 19.544107,
+    "count": 20,
+    "ingredients": [
+      {
+        "name": "garlic",
+        "grams": 2.175884
+      },
+      {
+        "name": "salmon",
+        "grams": 72.529465
+      },
+      {
+        "name": "green beans",
+        "grams": 26.325001
+      },
+      {
+        "name": "vinegar",
+        "grams": 0.129812
+      },
+      {
+        "name": "ginger",
+        "grams": 0.362647
+      },
+      {
+        "name": "jalapenos",
+        "grams": 0.725295
+      },
+      {
+        "name": "spinach (raw)",
+        "grams": 3.626473
+      },
+      {
+        "name": "onions",
+        "grams": 4.046835
+      },
+      {
+        "name": "lime",
+        "grams": 0.090662
+      },
+      {
+        "name": "shallots",
+        "grams": 7.368376
+      },
+      {
+        "name": "cilantro",
+        "grams": 0.725295
+      },
+      {
+        "name": "millet",
+        "grams": 10.384983
+      },
+      {
+        "name": "bok choy",
+        "grams": 2.596246
+      },
+      {
+        "name": "spinach (cooked)",
+        "grams": 2.596246
+      },
+      {
+        "name": "brown rice",
+        "grams": 14.505893
+      },
+      {
+        "name": "beef",
+        "grams": 77.887367
+      },
+      {
+        "name": "olive oil",
+        "grams": 1.73822
+      },
+      {
+        "name": "lemon juice",
+        "grams": 0.725295
+      },
+      {
+        "name": "salt",
+        "grams": 0.278683
+      },
+      {
+        "name": "chili",
+        "grams": 0.181324
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1565898402/rgb.png"
+  },
+  {
+    "id": "dish_1558376984",
+    "kcal": 671.67804,
+    "mass": 350.0,
+    "protein": 45.440006,
+    "carbs": 30.23,
+    "fat": 45.584,
+    "count": 5,
+    "ingredients": [
+      {
+        "name": "almonds",
+        "grams": 58.0
+      },
+      {
+        "name": "deprecated",
+        "grams": 143.0
+      },
+      {
+        "name": "sausage",
+        "grams": 60.0
+      },
+      {
+        "name": "mixed greens",
+        "grams": 15.0
+      },
+      {
+        "name": "grapes",
+        "grams": 74.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558376984/rgb.png"
+  },
+  {
+    "id": "dish_1563566965",
+    "kcal": 370.827026,
+    "mass": 286.0,
+    "protein": 13.121026,
+    "carbs": 56.243797,
+    "fat": 12.088502,
+    "count": 14,
+    "ingredients": [
+      {
+        "name": "salt",
+        "grams": 0.380012
+      },
+      {
+        "name": "parsley",
+        "grams": 2.404509
+      },
+      {
+        "name": "wild rice",
+        "grams": 187.0
+      },
+      {
+        "name": "blueberries",
+        "grams": 2.45045
+      },
+      {
+        "name": "olive oil",
+        "grams": 9.469467
+      },
+      {
+        "name": "arugula",
+        "grams": 40.317581
+      },
+      {
+        "name": "chard",
+        "grams": 6.126126
+      },
+      {
+        "name": "mustard",
+        "grams": 0.382883
+      },
+      {
+        "name": "pecans",
+        "grams": 1.225225
+      },
+      {
+        "name": "vinegar",
+        "grams": 3.553157
+      },
+      {
+        "name": "mustard greens",
+        "grams": 6.011271
+      },
+      {
+        "name": "chickpeas",
+        "grams": 24.045084
+      },
+      {
+        "name": "garlic",
+        "grams": 0.22973
+      },
+      {
+        "name": "pepper",
+        "grams": 2.404509
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563566965/rgb.png"
+  },
+  {
+    "id": "dish_1564773976",
+    "kcal": 516.089478,
+    "mass": 463.0,
+    "protein": 52.714333,
+    "carbs": 26.4142,
+    "fat": 22.14978,
+    "count": 19,
+    "ingredients": [
+      {
+        "name": "cherry tomatoes",
+        "grams": 59.23077
+      },
+      {
+        "name": "chicken breast",
+        "grams": 106.0
+      },
+      {
+        "name": "shallots",
+        "grams": 0.646154
+      },
+      {
+        "name": "olive oil",
+        "grams": 2.584615
+      },
+      {
+        "name": "mayonnaise",
+        "grams": 10.338462
+      },
+      {
+        "name": "arugula",
+        "grams": 3.230769
+      },
+      {
+        "name": "salmon",
+        "grams": 64.615387
+      },
+      {
+        "name": "pepper",
+        "grams": 1.292308
+      },
+      {
+        "name": "pickles",
+        "grams": 0.646154
+      },
+      {
+        "name": "chive",
+        "grams": 0.161538
+      },
+      {
+        "name": "olives",
+        "grams": 21.0
+      },
+      {
+        "name": "salt",
+        "grams": 0.161538
+      },
+      {
+        "name": "garlic",
+        "grams": 0.646154
+      },
+      {
+        "name": "broccoli",
+        "grams": 58.0
+      },
+      {
+        "name": "parsley",
+        "grams": 0.646154
+      },
+      {
+        "name": "kale",
+        "grams": 3.230769
+      },
+      {
+        "name": "lemon juice",
+        "grams": 0.646154
+      },
+      {
+        "name": "lentils",
+        "grams": 12.923077
+      },
+      {
+        "name": "pineapple",
+        "grams": 117.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1564773976/rgb.png"
+  },
+  {
+    "id": "dish_1563898107",
+    "kcal": 440.69339,
+    "mass": 424.0,
+    "protein": 25.451927,
+    "carbs": 34.801258,
+    "fat": 23.117477,
+    "count": 8,
+    "ingredients": [
+      {
+        "name": "raspberries",
+        "grams": 40.0
+      },
+      {
+        "name": "greek yogurt",
+        "grams": 42.64159
+      },
+      {
+        "name": "blueberries",
+        "grams": 28.0
+      },
+      {
+        "name": "bacon",
+        "grams": 10.0
+      },
+      {
+        "name": "pineapple",
+        "grams": 119.0
+      },
+      {
+        "name": "milk",
+        "grams": 45.660465
+      },
+      {
+        "name": "chia seeds",
+        "grams": 10.697945
+      },
+      {
+        "name": "scrambled eggs",
+        "grams": 128.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1563898107/rgb.png"
+  },
+  {
+    "id": "dish_1558375886",
+    "kcal": 1050.511108,
+    "mass": 277.0,
+    "protein": 44.874004,
+    "carbs": 42.757,
+    "fat": 84.153,
+    "count": 3,
+    "ingredients": [
+      {
+        "name": "almonds",
+        "grams": 119.0
+      },
+      {
+        "name": "sausage",
+        "grams": 92.0
+      },
+      {
+        "name": "grapes",
+        "grams": 66.0
+      }
+    ],
+    "cafe": 1,
+    "imageSource": "https://storage.googleapis.com/nutrition5k_dataset/nutrition5k_dataset/imagery/realsense_overhead/dish_1558375886/rgb.png"
+  }
+]
