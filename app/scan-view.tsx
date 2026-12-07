@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type MouseEvent } from "react";
 import Image from "next/image";
 import { Camera, ImagePlus, Plus, ScanLine, Search } from "lucide-react";
-import { itemNutrition, mealKinds, sourceName, sourceUrl, totals, whole, type FoodItem } from "@/lib/nutrition";
+import { dayLabel, itemNutrition, mealKinds, sourceName, sourceUrl, totals, whole, type FoodItem } from "@/lib/nutrition";
 import type { Draft } from "@/lib/journal";
 import { MacroStrip, Notice } from "./ui";
 
@@ -53,7 +53,7 @@ export function PhotoIntake({ preview, stream, phase, error, onTake, onCapture, 
 
 export function Review({ draft, preview, onEdit, onRemove, onKind, onAdd, onSave, onDiscard, onDelete }:
   { draft: Draft; preview: string | null; onEdit: (item: FoodItem) => void; onRemove: (item: FoodItem) => void;
-    onKind: (kind: string) => void; onAdd: () => void; onSave: (eventTime: number, time: number) => void; onDiscard: () => void; onDelete: () => void }) {
+    onKind: (kind: string) => void; onAdd: () => void; onSave: (event: MouseEvent<HTMLButtonElement>, time: number) => void; onDiscard: () => void; onDelete: () => void }) {
   const uncertain = draft.items.some((item) => item.uncertain || !itemNutrition(item));
   const hasValues = draft.items.some((item) => itemNutrition(item));
   const summary = totals(draft.items);
@@ -84,11 +84,12 @@ export function Review({ draft, preview, onEdit, onRemove, onKind, onAdd, onSave
         </li>;
       })}</ul>
     </div>
+    <p className="fine review-date">Log for {dayLabel(draft.day)}</p>
     <div className="review-save">
       <label className="field"><span>Meal type</span><select value={draft.kind} onChange={(event) => onKind(event.target.value)}>
         {mealKinds.map((kind) => <option key={kind}>{kind}</option>)}
       </select></label>
-      <button className="button primary" disabled={uncertain || draft.items.length === 0} onClick={(event) => onSave(event.timeStamp, Date.now())}>{draft.revising ? "Save changes" : "Save to log"}</button>
+      <button className="button primary" disabled={uncertain || draft.items.length === 0} onClick={(event) => onSave(event, Date.now())}>{draft.revising ? "Save changes" : "Save to log"}</button>
     </div>
     <div className="review-other"><button className="text-button" onClick={onDiscard}>{draft.revising ? "Cancel changes" : "Discard draft"}</button>
       {draft.revising && <button className="text-button danger-text" onClick={onDelete}>Delete meal</button>}</div>

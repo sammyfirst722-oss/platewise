@@ -7,11 +7,13 @@ Platewise is a local-first food log. Take or choose a meal photo, check the food
 Use Node.js 22 or later and Ollama. In this directory, run these commands once to install the app and download the free local vision model. No account or API key is required.
 
     npm ci
-    ollama pull qwen3.5:2b
+    ollama pull qwen3.5:4b
     npm run build
     npm run start
 
 Open [Platewise on this computer](http://127.0.0.1:3000). If the scan says the local scanner is unavailable, open Ollama and run the scan again. The app talks to Ollama on loopback. Its model download is managed by Ollama's existing cache. The web app binds to loopback for local testing. The Android wrapper and HTTPS host are future steps.
+
+The scanner uses [Qwen3.5 4B through Ollama](https://ollama.com/library/qwen3.5:4b). The [model card](https://huggingface.co/Qwen/Qwen3.5-4B) lists Apache 2.0 licensing. Read the [accuracy benchmark](BENCHMARK.md) before relying on photo estimates.
 
 ## Data and sources
 
@@ -32,4 +34,4 @@ Open [Platewise on this computer](http://127.0.0.1:3000). If the scan says the l
 
 Browser tests use the installed Chrome browser with Pixel 7 emulation. Set the process variable PLATEWISE_LIVE to 1 to include the real photo and model test, and PLATEWISE_EVIDENCE to 1 to write screenshots beneath .local/evidence.
 
-Run the data script with the workspace Python interpreter. Its targets are catalog, train, and test. After the test photos are in .local/test, run npm run benchmark. It uses the same request handler as the app. Downloading the source data and running the benchmark are separate from running Platewise.
+Run the data script with the workspace Python interpreter. Its targets are catalog, train, and test. After the test photos are in .local/test, run npm run benchmark. It uses the same request handler as the app and writes fresh results to .local/benchmark-results.json. Downloading the source data and running the benchmark are separate from running Platewise.

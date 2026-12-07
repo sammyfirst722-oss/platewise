@@ -21,7 +21,7 @@ export function Today({ day, meals, goals, onDay, onScan, onSearch, onGoals, onE
     </header>
     <div className="today-grid">
       <section className="capture-card" aria-labelledby="capture-title">
-        <Image src="/meal-photo.webp" alt="" fill priority sizes="(max-width: 700px) 100vw, 600px" />
+        <Image src="/meal-photo.webp" alt="" fill unoptimized preload />
         <div className="capture-content">
           <h2 id="capture-title">Scan a meal</h2>
           <p>Get an estimate from a photo. Check the foods and portions before saving.</p>

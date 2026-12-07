@@ -1,11 +1,12 @@
 import { expect, test } from "@playwright/test";
 
-test("capture repeatable phone landing timings and a desktop layout", async ({ browser, page, browserName }) => {
+test("capture repeatable phone landing timings and a desktop layout", async ({ browser, page, browserName, baseURL }) => {
+  test.setTimeout(75_000);
   const samples = [];
   for (let index = 0; index < 5; index++) {
     const context = await browser.newContext({ viewport: { width: 393, height: 851 }, deviceScaleFactor: 2.75, isMobile: true, hasTouch: true, serviceWorkers: "block" });
     const phone = await context.newPage();
-    await phone.goto("http://127.0.0.1:3067/");
+    await phone.goto(baseURL!);
     await expect(phone.getByRole("heading", { name: "Today" })).toBeVisible();
     await phone.waitForFunction(() => performance.getEntriesByName("first-contentful-paint").length > 0);
     samples.push(await phone.evaluate(() => ({

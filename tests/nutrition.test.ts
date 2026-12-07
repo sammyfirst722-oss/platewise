@@ -34,7 +34,9 @@ test("catalog contains unique USDA source records with four real nonnegative nut
 
 test("search accepts prefixes and automated matching requires the food words", () => {
   assert.match(findFoods(index, "banan")[0][1].toLowerCase(), /banana/);
-  assert.match(findFoods(index, "banana")[0][1].toLowerCase(), /banana.*raw/);
+  const bananas = findFoods(index, "banana");
+  assert.match(bananas[0][1], /^bananas?, raw/i);
+  assert.match(bananas[1][1], /^bananas?, raw/i);
   assert.match(matchFood(index, "brown rice")?.[1].toLowerCase() ?? "", /rice/);
   assert.equal(matchFood(index, "unidentifiable alien soup"), null);
   assert.deepEqual(findFoods(index, "zzqzzq"), []);

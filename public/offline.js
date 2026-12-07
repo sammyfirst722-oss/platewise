@@ -1,9 +1,17 @@
 /* global self, caches, clients, location */
-const CACHE = "platewise-offline-v1";
+const CACHE = "platewise-offline-v2";
 const paths = ["/", "/foods.json", "/manifest.webmanifest", "/meal-photo.webp", "/platewise.png", "/platewise-192.png", "/platewise-512.png"];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(paths)).then(() => self.skipWaiting()));
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cache.addAll(paths);
+    const shell = await cache.match("/");
+    const html = await shell.text();
+    const assets = [...new Set(Array.from(html.matchAll(/(?:src|href)="(\/_next\/static\/[^"]+)"/g), (match) => match[1]))];
+    await cache.addAll(assets);
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener("activate", (event) => {

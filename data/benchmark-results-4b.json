@@ -1,0 +1,1861 @@
+[
+  {
+    "dish": "dish_1559233627",
+    "elapsedMs": 53809,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 64.919998,
+      "protein": 4.44,
+      "carbs": 0.168,
+      "fat": 5.04
+    },
+    "predicted": {
+      "kcal": 46.35,
+      "protein": 1.7534999999999998,
+      "carbs": 0.7964999999999999,
+      "fat": 4.428
+    },
+    "foods": [
+      {
+        "id": "058feb0e-f8b4-444e-b110-9c97dfe9c9cc",
+        "name": "Bacon",
+        "grams": 15,
+        "food": [
+          172439,
+          "Bacon, meatless",
+          309,
+          11.69,
+          5.31,
+          29.52,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1561663541",
+    "elapsedMs": 20933,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 124.32,
+      "protein": 2.912,
+      "carbs": 25.76,
+      "fat": 1.008
+    },
+    "predicted": {
+      "kcal": 54,
+      "protein": 0.895,
+      "carbs": 12.005,
+      "fat": 0.1
+    },
+    "foods": [
+      {
+        "id": "f4227aae-052d-43d3-b0dc-169a8cad167d",
+        "name": "Rice",
+        "grams": 50,
+        "food": [
+          168914,
+          "Rice noodles, cooked",
+          108,
+          1.79,
+          24.01,
+          0.2,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558114145",
+    "elapsedMs": 23182,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 57.27,
+      "protein": 0.581,
+      "carbs": 14.940001,
+      "fat": 0.166
+    },
+    "predicted": {
+      "kcal": 13.95,
+      "protein": 0.84,
+      "carbs": 2.5965,
+      "fat": 0.318
+    },
+    "foods": [
+      {
+        "id": "33d3eea9-eb00-46f0-94d5-439e6d8a9232",
+        "name": "Grape",
+        "grams": 15,
+        "food": [
+          168575,
+          "Grape leaves, raw",
+          93,
+          5.6,
+          17.31,
+          2.12,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1559844458",
+    "elapsedMs": 24751,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 55.889999,
+      "protein": 0.567,
+      "carbs": 14.580001,
+      "fat": 0.162
+    },
+    "predicted": {
+      "kcal": 37.35,
+      "protein": 0.405,
+      "carbs": 8.73,
+      "fat": 0.09000000000000001
+    },
+    "foods": [
+      {
+        "id": "e7e22c2e-1628-4f49-b8ed-658e0991be00",
+        "name": "Grapes",
+        "grams": 45,
+        "food": [
+          2709237,
+          "Grapes, raw",
+          83,
+          0.9,
+          19.4,
+          0.2,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558718680",
+    "elapsedMs": 24820,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 132.962997,
+      "protein": 5.152,
+      "carbs": 5.221,
+      "fat": 11.385
+    },
+    "predicted": {
+      "kcal": 23.4,
+      "protein": 1.8792,
+      "carbs": 0.5352,
+      "fat": 1.5792
+    },
+    "foods": [
+      {
+        "id": "609fe7b1-9a52-4628-a8a5-672fde9587d0",
+        "name": "Almond",
+        "grams": 12,
+        "food": [
+          2706797,
+          "Almond chicken",
+          195,
+          15.66,
+          4.46,
+          13.16,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1562617703",
+    "elapsedMs": 24698,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 179.630005,
+      "protein": 4.51,
+      "carbs": 26.950001,
+      "fat": 6.49
+    },
+    "predicted": {
+      "kcal": 46.65,
+      "protein": 6.2565,
+      "carbs": 5.2065,
+      "fat": 0.4455
+    },
+    "foods": [
+      {
+        "id": "7f3119e5-90ab-40dc-8ecb-3859cee0b423",
+        "name": "Meat",
+        "grams": 15,
+        "food": [
+          174268,
+          "Meat extender",
+          311,
+          41.71,
+          34.71,
+          2.97,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558461607",
+    "elapsedMs": 26446,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 87.629997,
+      "protein": 0.889,
+      "carbs": 22.860001,
+      "fat": 0.254
+    },
+    "predicted": {
+      "kcal": 12.45,
+      "protein": 0.135,
+      "carbs": 2.9099999999999997,
+      "fat": 0.03
+    },
+    "foods": [
+      {
+        "id": "038281d7-ad70-4d15-9c0c-3658dbe976e1",
+        "name": "Grapes",
+        "grams": 15,
+        "food": [
+          2709237,
+          "Grapes, raw",
+          83,
+          0.9,
+          19.4,
+          0.2,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1565020796",
+    "elapsedMs": 23662,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 90.599998,
+      "protein": 12.06,
+      "carbs": 0.749,
+      "fat": 3.542
+    },
+    "predicted": {
+      "kcal": 152.35,
+      "protein": 7.437500000000001,
+      "carbs": 2.3485,
+      "fat": 13.024000000000001
+    },
+    "foods": [
+      {
+        "id": "25e8315f-3859-4525-9f79-a6a059b028ff",
+        "name": "Bacon",
+        "grams": 15,
+        "food": [
+          172439,
+          "Bacon, meatless",
+          309,
+          11.69,
+          5.31,
+          29.52,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "2a212d64-d17d-4514-ad8c-38866146fc50",
+        "name": "Feta cheese",
+        "grams": 40,
+        "food": [
+          173420,
+          "Cheese, feta",
+          265,
+          14.21,
+          3.88,
+          21.49,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1565811000",
+    "elapsedMs": 30447,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 342.850006,
+      "protein": 64.129997,
+      "carbs": 0.72,
+      "fat": 7.46
+    },
+    "predicted": {
+      "kcal": 302.5,
+      "protein": 33.47,
+      "carbs": 9.025,
+      "fat": 15.885000000000002
+    },
+    "foods": [
+      {
+        "id": "c8e385f2-22fc-4bdb-baa0-1aba37b81ec5",
+        "name": "Spinach",
+        "grams": 150,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "41419c40-2b07-4d0e-bf15-4234f6bdfb78",
+        "name": "Chicken breast",
+        "grams": 200,
+        "food": [
+          174608,
+          "Chicken breast, roll, oven-roasted",
+          134,
+          14.59,
+          1.79,
+          7.65,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1565117463",
+    "elapsedMs": 31819,
+    "status": "food",
+    "complete": false,
+    "expected": {
+      "kcal": 435.312988,
+      "protein": 19.696001,
+      "carbs": 53.588001,
+      "fat": 15.939
+    },
+    "predicted": null,
+    "foods": [
+      {
+        "id": "405ed737-b3bd-4aae-80dd-89aa1dad7fe5",
+        "name": "Pizza slice",
+        "grams": null,
+        "food": null,
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "09bf11de-6d97-4b60-b5e7-d2d816f54d00",
+        "name": "Cauliflower salad",
+        "grams": 120,
+        "food": null,
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558373008",
+    "elapsedMs": 24931,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 251.558014,
+      "protein": 14.089001,
+      "carbs": 3.066,
+      "fat": 19.929001
+    },
+    "predicted": {
+      "kcal": 36.75,
+      "protein": 0.4755,
+      "carbs": 7.944,
+      "fat": 0.33
+    },
+    "foods": [
+      {
+        "id": "c7c2d83a-dc30-4add-9804-4cc257f06fcd",
+        "name": "Chestnut",
+        "grams": 15,
+        "food": [
+          2707499,
+          "Chestnuts",
+          245,
+          3.17,
+          52.96,
+          2.2,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1559849412",
+    "elapsedMs": 24100,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 352.641022,
+      "protein": 13.664001,
+      "carbs": 13.847,
+      "fat": 30.195
+    },
+    "predicted": {
+      "kcal": 23.4,
+      "protein": 1.8792,
+      "carbs": 0.5352,
+      "fat": 1.5792
+    },
+    "foods": [
+      {
+        "id": "f961258d-3726-400d-8c19-02da54f01d70",
+        "name": "Almond",
+        "grams": 12,
+        "food": [
+          2706797,
+          "Almond chicken",
+          195,
+          15.66,
+          4.46,
+          13.16,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558546558",
+    "elapsedMs": 26296,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 254.364014,
+      "protein": 9.856,
+      "carbs": 9.988,
+      "fat": 21.780001
+    },
+    "predicted": {
+      "kcal": 23.4,
+      "protein": 1.8792,
+      "carbs": 0.5352,
+      "fat": 1.5792
+    },
+    "foods": [
+      {
+        "id": "4adf973a-1ed7-4224-9846-8b09f80d0320",
+        "name": "Almond",
+        "grams": 12,
+        "food": [
+          2706797,
+          "Almond chicken",
+          195,
+          15.66,
+          4.46,
+          13.16,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1563389600",
+    "elapsedMs": 30235,
+    "status": "food",
+    "complete": false,
+    "expected": {
+      "kcal": 451.428009,
+      "protein": 44.473999,
+      "carbs": 2.924,
+      "fat": 29.046
+    },
+    "predicted": {
+      "kcal": 115.2,
+      "protein": 13.816,
+      "carbs": 2.2239999999999998,
+      "fat": 6.976000000000001
+    },
+    "foods": [
+      {
+        "id": "3c5eb527-c4a4-406d-b9b4-d790461917f3",
+        "name": "Cherry tomatoes",
+        "grams": 45,
+        "food": null,
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "06b5599b-1115-45a9-9acf-a08156066eab",
+        "name": "Tofu",
+        "grams": 80,
+        "food": [
+          172475,
+          "Tofu, raw, firm, prepared with calcium sulfate",
+          144,
+          17.27,
+          2.78,
+          8.72,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558376212",
+    "elapsedMs": 25070,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 300.612,
+      "protein": 11.648001,
+      "carbs": 11.804,
+      "fat": 25.74
+    },
+    "predicted": {
+      "kcal": 23.4,
+      "protein": 1.8792,
+      "carbs": 0.5352,
+      "fat": 1.5792
+    },
+    "foods": [
+      {
+        "id": "1d89234a-06b3-4f9e-baac-566ce685fe15",
+        "name": "Almond",
+        "grams": 12,
+        "food": [
+          2706797,
+          "Almond chicken",
+          195,
+          15.66,
+          4.46,
+          13.16,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1563984140",
+    "elapsedMs": 27089,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 245.439987,
+      "protein": 47.200001,
+      "carbs": 3.304,
+      "fat": 0.944
+    },
+    "predicted": {
+      "kcal": 583.5,
+      "protein": 38.400000000000006,
+      "carbs": 2.325,
+      "fat": 46.71
+    },
+    "foods": [
+      {
+        "id": "53c2fe13-ba95-4f0d-9a29-70ee4b0ce29a",
+        "name": "Cheese",
+        "grams": 150,
+        "food": [
+          170843,
+          "Cheese, fontina",
+          389,
+          25.6,
+          1.55,
+          31.14,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1562099134",
+    "elapsedMs": 45133,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 271.641266,
+      "protein": 17.734715,
+      "carbs": 18.565031,
+      "fat": 14.042557
+    },
+    "predicted": {
+      "kcal": 521.6,
+      "protein": 44.605,
+      "carbs": 34.434,
+      "fat": 22.974
+    },
+    "foods": [
+      {
+        "id": "40aba17e-2124-4080-8b53-94614a52fd31",
+        "name": "Chicken drumstick",
+        "grams": 150,
+        "food": [
+          2706004,
+          "Chicken drumstick, baked or broiled, skin eaten, from pre-cooked",
+          206,
+          25.65,
+          0.12,
+          11.46,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "6d5ad622-666f-4147-88f7-2810502891c1",
+        "name": "Salad greens",
+        "grams": 80,
+        "food": [
+          2709792,
+          "Mixed salad greens, raw",
+          21,
+          1.31,
+          3.43,
+          0.21,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "fdf85237-be77-4b56-bc33-67e6d6e5cd21",
+        "name": "Carrots",
+        "grams": 40,
+        "food": [
+          170393,
+          "Carrots, raw",
+          41,
+          0.93,
+          9.58,
+          0.24,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "bf0e3e73-4d38-48e1-b5c2-449daaa15892",
+        "name": "Roti",
+        "grams": 60,
+        "food": [
+          2707713,
+          "Bread, chappatti or roti",
+          299,
+          7.85,
+          46.13,
+          9.2,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1564588919",
+    "elapsedMs": 40107,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 335.944183,
+      "protein": 25.093241,
+      "carbs": 41.001797,
+      "fat": 7.606813
+    },
+    "predicted": {
+      "kcal": 417.45,
+      "protein": 20.961,
+      "carbs": 43.006499999999996,
+      "fat": 18.9525
+    },
+    "foods": [
+      {
+        "id": "a14f4918-7cd2-41ec-9a41-6aa9dfa40e89",
+        "name": "Blueberries",
+        "grams": 45,
+        "food": [
+          171711,
+          "Blueberries, raw",
+          57,
+          0.74,
+          14.49,
+          0.33,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "d33ad73c-d247-4748-ab30-f7e7358e56d0",
+        "name": "Potatoes",
+        "grams": 120,
+        "food": [
+          170115,
+          "Potatoes, microwaved, cooked, in skin, skin with salt",
+          132,
+          4.39,
+          29.63,
+          0.1,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "79050d04-afcd-4d92-b2db-771f89853b44",
+        "name": "Cheese",
+        "grams": 60,
+        "food": [
+          170843,
+          "Cheese, fontina",
+          389,
+          25.6,
+          1.55,
+          31.14,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1563909550",
+    "elapsedMs": 41317,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 310.31958,
+      "protein": 8.625765,
+      "carbs": 44.664116,
+      "fat": 11.850177
+    },
+    "predicted": {
+      "kcal": 351.4,
+      "protein": 8.808,
+      "carbs": 61.904,
+      "fat": 7.612
+    },
+    "foods": [
+      {
+        "id": "6c698f2b-a8e4-4e1d-af56-c0b51d788ed7",
+        "name": "Green beans",
+        "grams": 150,
+        "food": [
+          2709851,
+          "Green beans, cooked, from restaurant",
+          78,
+          1.96,
+          7.32,
+          4.6,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "667b56c4-0688-40e9-a665-cba2e45c6641",
+        "name": "Spinach",
+        "grams": 80,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "7712c25e-4cb8-4b23-ab05-c31754ce69f9",
+        "name": "Rice",
+        "grams": 200,
+        "food": [
+          168914,
+          "Rice noodles, cooked",
+          108,
+          1.79,
+          24.01,
+          0.2,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1565711498",
+    "elapsedMs": 33621,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 246.827271,
+      "protein": 16.580688,
+      "carbs": 10.568151,
+      "fat": 15.955486
+    },
+    "predicted": {
+      "kcal": 125.65,
+      "protein": 8.499,
+      "carbs": 2.6305,
+      "fat": 8.829
+    },
+    "foods": [
+      {
+        "id": "8102edf1-6703-48d1-99be-5f47331da406",
+        "name": "Brussels sprouts",
+        "grams": 15,
+        "food": [
+          170383,
+          "Brussels sprouts, raw",
+          43,
+          3.38,
+          8.95,
+          0.3,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "9d6391bb-1e35-4d5b-85e5-8cc2f401ebca",
+        "name": "Scrambled eggs",
+        "grams": 80,
+        "food": [
+          172187,
+          "Egg, whole, cooked, scrambled",
+          149,
+          9.99,
+          1.61,
+          10.98,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1563220987",
+    "elapsedMs": 29827,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 224.987503,
+      "protein": 22.457699,
+      "carbs": 4.072388,
+      "fat": 12.479591
+    },
+    "predicted": {
+      "kcal": 207.9,
+      "protein": 22.743,
+      "carbs": 3.774,
+      "fat": 11.592000000000002
+    },
+    "foods": [
+      {
+        "id": "ecd7f7b5-b084-4ae8-8337-bc7e2e263201",
+        "name": "Chicken breast",
+        "grams": 150,
+        "food": [
+          174608,
+          "Chicken breast, roll, oven-roasted",
+          134,
+          14.59,
+          1.79,
+          7.65,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "7b3419bc-dd39-4a09-8039-7693d5ea59b3",
+        "name": "Spinach",
+        "grams": 30,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1565898128",
+    "elapsedMs": 37063,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 209.030762,
+      "protein": 24.271492,
+      "carbs": 6.154403,
+      "fat": 8.73466
+    },
+    "predicted": {
+      "kcal": 166.8,
+      "protein": 21.558999999999997,
+      "carbs": 12.005,
+      "fat": 2.908
+    },
+    "foods": [
+      {
+        "id": "a8bff75d-b884-421e-8d14-7f993ca61504",
+        "name": "Rice",
+        "grams": 50,
+        "food": [
+          168914,
+          "Rice noodles, cooked",
+          108,
+          1.79,
+          24.01,
+          0.2,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "cfb98f1a-67bd-4c46-9d26-4c5e1e96952a",
+        "name": "Fish",
+        "grams": 120,
+        "food": [
+          2706223,
+          "Fish, raw",
+          94,
+          17.22,
+          0,
+          2.34,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1564686966",
+    "elapsedMs": 28160,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 153.204697,
+      "protein": 13.087502,
+      "carbs": 2.514239,
+      "fat": 10.102215
+    },
+    "predicted": {
+      "kcal": 155.5,
+      "protein": 20.855,
+      "carbs": 17.355,
+      "fat": 1.485
+    },
+    "foods": [
+      {
+        "id": "8ef70218-4a0c-4d29-942c-020d430625fd",
+        "name": "Meat",
+        "grams": 50,
+        "food": [
+          174268,
+          "Meat extender",
+          311,
+          41.71,
+          34.71,
+          2.97,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1562774159",
+    "elapsedMs": 44236,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 90.76355,
+      "protein": 1.955,
+      "carbs": 15.496128,
+      "fat": 3.002097
+    },
+    "predicted": {
+      "kcal": 37.050000000000004,
+      "protein": 1.431,
+      "carbs": 8.0625,
+      "fat": 0.2985
+    },
+    "foods": [
+      {
+        "id": "78b5af75-3b83-41e5-9a3c-50fc24877ee7",
+        "name": "Spinach",
+        "grams": 30,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "d1f9c4b5-92aa-4e49-bbd1-0151e99b033e",
+        "name": "Blueberries",
+        "grams": 15,
+        "food": [
+          171711,
+          "Blueberries, raw",
+          57,
+          0.74,
+          14.49,
+          0.33,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "854dea03-1cf2-493e-b17f-1b19b7a9f60a",
+        "name": "Strawberries",
+        "grams": 20,
+        "food": [
+          167762,
+          "Strawberries, raw",
+          32,
+          0.67,
+          7.68,
+          0.3,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "f613ba8a-2a9a-42d7-b8ec-5af434fdaa31",
+        "name": "Cantaloupe",
+        "grams": 40,
+        "food": [
+          2709226,
+          "Cantaloupe, raw",
+          38,
+          0.82,
+          8.16,
+          0.18,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1566502573",
+    "elapsedMs": 42889,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 821.510193,
+      "protein": 51.18927,
+      "carbs": 60.718185,
+      "fat": 43.20623
+    },
+    "predicted": {
+      "kcal": 487,
+      "protein": 53.92099999999999,
+      "carbs": 41.418000000000006,
+      "fat": 13.32
+    },
+    "foods": [
+      {
+        "id": "f12d4e44-38b0-41c2-8b66-36dc831cb4b3",
+        "name": "Chickpeas",
+        "grams": 120,
+        "food": [
+          173799,
+          "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",
+          164,
+          8.86,
+          27.42,
+          2.59,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "50d1f34b-537f-446c-9d66-f2e4f4babb46",
+        "name": "Spinach",
+        "grams": 80,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "a2f019a4-1a44-44d6-8756-2fb37d9d54f7",
+        "name": "Corn",
+        "grams": 30,
+        "food": [
+          2709783,
+          "Corn, raw",
+          86,
+          3.27,
+          18.7,
+          1.35,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "f391f7ce-e6fb-470f-b640-4e0878a4359b",
+        "name": "Chicken",
+        "grams": 150,
+        "food": [
+          2706087,
+          "Chicken, chicken roll, roasted",
+          164,
+          26.68,
+          0,
+          6.33,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1560368019",
+    "elapsedMs": 54302,
+    "status": "food",
+    "complete": false,
+    "expected": {
+      "kcal": 436.965942,
+      "protein": 26.125687,
+      "carbs": 49.96254,
+      "fat": 21.659855
+    },
+    "predicted": {
+      "kcal": 276.2,
+      "protein": 25.740999999999996,
+      "carbs": 12.333,
+      "fat": 14.619000000000002
+    },
+    "foods": [
+      {
+        "id": "5b6695b5-f148-44a9-9194-bd6b34df944b",
+        "name": "Pizza slice",
+        "grams": 120,
+        "food": null,
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "00e7b355-5543-42eb-a29f-9239e0f726aa",
+        "name": "Spinach",
+        "grams": 80,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "5f9eac5e-47bb-4dd1-8ec1-a28a34032c7a",
+        "name": "Green beans",
+        "grams": 60,
+        "food": [
+          2709851,
+          "Green beans, cooked, from restaurant",
+          78,
+          1.96,
+          7.32,
+          4.6,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "a3eaa2a4-3be5-4c3e-936b-d2227b3c1015",
+        "name": "Eggplant",
+        "grams": 40,
+        "food": [
+          169228,
+          "Eggplant, raw",
+          25,
+          0.98,
+          5.88,
+          0.18,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "f6030b1d-e62d-4bcc-ab87-2e7b952c8c75",
+        "name": "Chicken breast",
+        "grams": 150,
+        "food": [
+          174608,
+          "Chicken breast, roll, oven-roasted",
+          134,
+          14.59,
+          1.79,
+          7.65,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1565898402",
+    "elapsedMs": 53191,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 384.799225,
+      "protein": 39.424374,
+      "carbs": 9.462811,
+      "fat": 19.544107
+    },
+    "predicted": {
+      "kcal": 420.94999999999993,
+      "protein": 36.9895,
+      "carbs": 50.013,
+      "fat": 10.285
+    },
+    "foods": [
+      {
+        "id": "93338f29-d865-4228-a33c-45613a771305",
+        "name": "Green beans",
+        "grams": 120,
+        "food": [
+          2709851,
+          "Green beans, cooked, from restaurant",
+          78,
+          1.96,
+          7.32,
+          4.6,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "25782d21-4c53-40bd-9c44-3628a6b8c286",
+        "name": "Meat",
+        "grams": 80,
+        "food": [
+          174268,
+          "Meat extender",
+          311,
+          41.71,
+          34.71,
+          2.97,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "76c7dfba-f435-4bd7-ba52-64ab632125fe",
+        "name": "Rice",
+        "grams": 40,
+        "food": [
+          168914,
+          "Rice noodles, cooked",
+          108,
+          1.79,
+          24.01,
+          0.2,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "caa6018e-1c91-4a4e-be8b-95a019084582",
+        "name": "Tomatoes",
+        "grams": 30,
+        "food": [
+          2709719,
+          "Tomatoes, raw",
+          20,
+          0.82,
+          4.04,
+          0.31,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "668aaeb3-0bf1-4d3d-aec5-b3147cfb7552",
+        "name": "Carrots",
+        "grams": 15,
+        "food": [
+          170393,
+          "Carrots, raw",
+          41,
+          0.93,
+          9.58,
+          0.24,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "96fb02ec-fe2d-48e0-b149-3921c97f4424",
+        "name": "Olives",
+        "grams": 20,
+        "food": [
+          2710088,
+          "Olives, NFS",
+          116,
+          0.84,
+          6.04,
+          10.9,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558376984",
+    "elapsedMs": 45287,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 671.67804,
+      "protein": 45.440006,
+      "carbs": 30.23,
+      "fat": 45.584
+    },
+    "predicted": {
+      "kcal": 259.05,
+      "protein": 8.069999999999999,
+      "carbs": 47.537,
+      "fat": 5.1875
+    },
+    "foods": [
+      {
+        "id": "e2a19bf8-f757-4910-8eb1-f7b45b6c49ab",
+        "name": "Apple",
+        "grams": 150,
+        "food": [
+          2709215,
+          "Apple, raw",
+          61,
+          0.17,
+          14.8,
+          0.15,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "defe4cc1-e056-4cd1-92df-dfa302a49e8c",
+        "name": "Almond",
+        "grams": 25,
+        "food": [
+          2706797,
+          "Almond chicken",
+          195,
+          15.66,
+          4.46,
+          13.16,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "3973f48f-945f-4008-a5dd-6b886457888a",
+        "name": "Grape",
+        "grams": 45,
+        "food": [
+          168575,
+          "Grape leaves, raw",
+          93,
+          5.6,
+          17.31,
+          2.12,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "6dda2deb-c7aa-4b84-bac4-10d670105b13",
+        "name": "Chestnut",
+        "grams": 30,
+        "food": [
+          2707499,
+          "Chestnuts",
+          245,
+          3.17,
+          52.96,
+          2.2,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "fc939c73-1191-4cdf-8765-f182e9ae287b",
+        "name": "Spinach",
+        "grams": 15,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1563566965",
+    "elapsedMs": 47859,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 370.827026,
+      "protein": 13.121026,
+      "carbs": 56.243797,
+      "fat": 12.088502
+    },
+    "predicted": {
+      "kcal": 222.95,
+      "protein": 20.058500000000002,
+      "carbs": 24.644,
+      "fat": 7.5855
+    },
+    "foods": [
+      {
+        "id": "5a3b0573-3f9b-4cf1-9312-4efdb4b7e027",
+        "name": "Arugula",
+        "grams": 120,
+        "food": [
+          169387,
+          "Arugula, raw",
+          25,
+          2.58,
+          3.65,
+          0.66,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "beffe771-4b77-484a-9408-eb3dc7753340",
+        "name": "Spinach",
+        "grams": 80,
+        "food": [
+          168462,
+          "Spinach, raw",
+          23,
+          2.86,
+          3.63,
+          0.39,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "69ee678f-f20c-4d55-a9d7-0fab385368db",
+        "name": "Chickpeas",
+        "grams": 45,
+        "food": [
+          173799,
+          "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",
+          164,
+          8.86,
+          27.42,
+          2.59,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "ccb60e39-1b32-4056-ba9e-ca18a3a3b590",
+        "name": "Carrots",
+        "grams": 35,
+        "food": [
+          170393,
+          "Carrots, raw",
+          41,
+          0.93,
+          9.58,
+          0.24,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "0aed68d4-a3f5-4b08-95e0-722831874eca",
+        "name": "Tofu",
+        "grams": 60,
+        "food": [
+          172475,
+          "Tofu, raw, firm, prepared with calcium sulfate",
+          144,
+          17.27,
+          2.78,
+          8.72,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1564773976",
+    "elapsedMs": 49191,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 516.089478,
+      "protein": 52.714333,
+      "carbs": 26.4142,
+      "fat": 22.14978
+    },
+    "predicted": {
+      "kcal": 366.5,
+      "protein": 25.4025,
+      "carbs": 30.984499999999997,
+      "fat": 16.6385
+    },
+    "foods": [
+      {
+        "id": "1107c62c-37dd-4fd2-8195-8353c9b90391",
+        "name": "Pineapple",
+        "grams": 120,
+        "food": [
+          2709260,
+          "Pineapple, raw",
+          60,
+          0.46,
+          14.09,
+          0.21,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "27052486-6415-467a-8fcf-4a3ff099f24c",
+        "name": "Chicken breast",
+        "grams": 150,
+        "food": [
+          174608,
+          "Chicken breast, roll, oven-roasted",
+          134,
+          14.59,
+          1.79,
+          7.65,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "f4461802-47b4-4c96-a000-1adc485851a3",
+        "name": "Broccoli",
+        "grams": 80,
+        "food": [
+          170379,
+          "Broccoli, raw",
+          34,
+          2.82,
+          6.64,
+          0.37,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "7ad23b32-8cff-407c-b1aa-31748e460e20",
+        "name": "Tomato",
+        "grams": 60,
+        "food": [
+          2709726,
+          "Tomato, green, pickled",
+          40,
+          1,
+          9.09,
+          0.18,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "b87c8708-c106-4c7e-9794-e6f95cb742ba",
+        "name": "Olive",
+        "grams": 15,
+        "food": [
+          2710092,
+          "Olive tapenade",
+          282,
+          0.73,
+          4.17,
+          30.05,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1563898107",
+    "elapsedMs": 59090,
+    "status": "food",
+    "complete": false,
+    "expected": {
+      "kcal": 440.69339,
+      "protein": 25.451927,
+      "carbs": 34.801258,
+      "fat": 23.117477
+    },
+    "predicted": {
+      "kcal": 374.15,
+      "protein": 22.825999999999997,
+      "carbs": 18.8665,
+      "fat": 24.143499999999996
+    },
+    "foods": [
+      {
+        "id": "f4fa92a1-1588-4971-98b5-fbf491c24a99",
+        "name": "Bacon",
+        "grams": 30,
+        "food": [
+          172439,
+          "Bacon, meatless",
+          309,
+          11.69,
+          5.31,
+          29.52,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "80901119-7373-46df-902c-94c8238fd27d",
+        "name": "Eggs",
+        "grams": 150,
+        "food": [
+          2707152,
+          "Egg, whole, raw",
+          143,
+          12.4,
+          0.96,
+          9.96,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "e62fa1b7-b0a8-4d50-9955-cefa8f2b9af0",
+        "name": "Pineapple",
+        "grams": 80,
+        "food": [
+          2709260,
+          "Pineapple, raw",
+          60,
+          0.46,
+          14.09,
+          0.21,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "2b85ff46-0e5b-42b0-8318-aebc49f08a80",
+        "name": "Raspberries",
+        "grams": 20,
+        "food": [
+          167755,
+          "Raspberries, raw",
+          52,
+          1.2,
+          11.94,
+          0.65,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "2b7e4e39-581f-4bbe-b92a-1a8bd24576ba",
+        "name": "Blueberries",
+        "grams": 15,
+        "food": [
+          171711,
+          "Blueberries, raw",
+          57,
+          0.74,
+          14.49,
+          0.33,
+          "sr"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "24ead797-f3b9-40a7-87cf-3f19c95617d4",
+        "name": "Chia pudding",
+        "grams": 40,
+        "food": null,
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  },
+  {
+    "dish": "dish_1558375886",
+    "elapsedMs": 31490,
+    "status": "food",
+    "complete": true,
+    "expected": {
+      "kcal": 1050.511108,
+      "protein": 44.874004,
+      "carbs": 42.757,
+      "fat": 84.153
+    },
+    "predicted": {
+      "kcal": 161.95,
+      "protein": 5.375,
+      "carbs": 8.1625,
+      "fat": 13.165
+    },
+    "foods": [
+      {
+        "id": "a43bce3b-2d1f-4279-bf1d-aa19b749c974",
+        "name": "Grapes",
+        "grams": 15,
+        "food": [
+          2709237,
+          "Grapes, raw",
+          83,
+          0.9,
+          19.4,
+          0.2,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      },
+      {
+        "id": "e5e26693-0417-435b-bc0a-eb634a49ca61",
+        "name": "Almonds",
+        "grams": 25,
+        "food": [
+          2707485,
+          "Almonds, NFS",
+          598,
+          20.96,
+          21.01,
+          52.54,
+          "survey"
+        ],
+        "uncertain": false,
+        "override": null
+      }
+    ]
+  }
+]

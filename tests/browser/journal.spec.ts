@@ -82,6 +82,11 @@ test("browser handles camera unavailable, a blurry photo, API failure and real o
   });
   await page.goto("/");
   await nav(page, "Scan").click();
+  const phone = page.viewportSize()!;
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(phone.width);
+  await page.setViewportSize({ width: 320, height: phone.height });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await page.setViewportSize(phone);
   await takeEvidence(page, "scan-phone");
   await page.getByRole("button", { name: "Take photo" }).click();
   await expect(alert(page)).toContainText("The camera couldn’t open");
@@ -151,6 +156,28 @@ test("camera capture produces a photo preview and closes the camera", async ({ p
   await expect(page.locator("video")).toHaveCount(0);
 });
 
+test("cancel a pending scan and keep the selected photo", async ({ page }) => {
+  await page.goto("/");
+  await nav(page, "Scan").click();
+  await page.locator("input[type=file]").setInputFiles(photo);
+  let finishRequest: () => void = () => {};
+  const blocked = new Promise<void>((resolve) => { finishRequest = resolve; });
+  await page.route("**/api/scan", async (route) => {
+    await blocked;
+    await route.abort().catch(() => {});
+  });
+  try {
+    await page.getByRole("button", { name: "Scan photo" }).click();
+    await expect(page.getByText("Reading your photo…")).toBeVisible();
+    await page.getByRole("button", { name: "Cancel scan" }).click();
+  } finally {
+    finishRequest();
+  }
+  await expect(page.getByRole("img", { name: "Your selected meal photo" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Scan photo" })).toBeEnabled();
+  await expect(page.getByRole("status").filter({ hasText: "Scan canceled" })).toBeVisible();
+});
+
 test("real photo to corrected meal, with actual AI response and USDA source", async ({ page }) => {
   test.skip(!process.env.PLATEWISE_LIVE, "Run explicitly with the local vision model available.");
   test.setTimeout(145_000);
@@ -176,8 +203,18 @@ test("real photo to corrected meal, with actual AI response and USDA source", as
   await page.getByRole("button", { name: "Save food" }).click();
   await expect(items.first()).toContainText("120 g");
   await expect(items.first().getByRole("link", { name: /USDA/ })).toHaveAttribute("href", /fdc.nal.usda.gov\/food-details/);
+  await items.first().getByRole("button", { name: /^Edit / }).click();
+  await page.getByLabel("Enter nutrition for this portion").check();
+  await page.getByLabel("Calories (kcal)").fill("190");
+  await page.getByLabel("Protein (g)").fill("18");
+  await page.getByLabel("Carbs (g)").fill("10");
+  await page.getByLabel("Fat (g)").fill("8");
+  await page.getByRole("button", { name: "Save food" }).click();
+  await expect(items.first()).toContainText("190 kcal");
+  await expect(items.first()).toContainText("18 g protein · 10 g carbs · 8 g fat");
   await page.getByRole("button", { name: "Save to log" }).click();
   await expect(page.locator(".meal-row")).toContainText("Checked food");
+  await expect(page.locator(".meal-row")).toContainText("190 kcal");
 });
 
 test("real non-food image returns recovery without a meal total", async ({ page }) => {

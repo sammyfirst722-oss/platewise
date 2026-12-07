@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { Camera, ChartNoAxesColumnIncreasing, House, SlidersHorizontal } from "lucide-react";
 import { changeJournal, clearJournal, setDraftItems, useJournal, type Draft, type Journal } from "@/lib/journal";
 import { dayKey, displayName, itemNutrition, newItem, type Food, type FoodItem, type Meal, type ScanResult } from "@/lib/nutrition";
@@ -26,6 +26,7 @@ const uploadErrors: Record<string, string> = {
   invalid_result: "The scanner couldn’t read this meal. Try another photo or search for the food.",
   timeout: "The scan took too long. Try a simpler photo or search for the food.",
   offline: "The scanner can’t be reached. Check your connection to Platewise or search for the food.",
+  origin: "The scan was blocked. Reopen Platewise and try again.",
 };
 const blankItem = (): FoodItem => ({ id: crypto.randomUUID(), name: "", grams: null, food: null, override: null, uncertain: false });
 
@@ -64,7 +65,7 @@ export function Platewise() {
   const [editor, setEditor] = useState<FoodItem | null>(null);
   const [confirm, setConfirm] = useState<"discard" | "delete" | Meal | null>(null);
   const main = useRef<HTMLElement>(null);
-  const saveClickAt = useRef(-Infinity);
+  const saveClick = useRef<{ time: number; x: number; y: number } | null>(null);
 
   useEffect(warmOffline, []);
   useEffect(() => () => { if (selected) URL.revokeObjectURL(selected.url); }, [selected]);
@@ -256,7 +257,7 @@ export function Platewise() {
     });
   }
 
-  function saveMeal(eventTime: number, time: number) {
+  function saveMeal(event: MouseEvent<HTMLButtonElement>, time: number) {
     if (!draft) return;
     const expectedId = draft.id;
     let saved = false;
@@ -272,7 +273,7 @@ export function Platewise() {
       return { ...current, meals: [...current.meals.filter((entry) => entry.id !== meal.id), meal], draft: null };
     });
     if (!updated || !saved) return;
-    saveClickAt.current = eventTime;
+    saveClick.current = event.detail > 0 ? { time: event.timeStamp, x: event.clientX, y: event.clientY } : null;
     setSelected(null);
     setScanError("");
     navigate("Today", draft.day);
@@ -328,8 +329,11 @@ export function Platewise() {
   }
 
   return <div className="app-shell" onClickCapture={(event) => {
-    const elapsed = event.timeStamp - saveClickAt.current;
-    if (event.detail > 0 && elapsed >= 0 && elapsed < 280) {
+    const saved = saveClick.current;
+    if (!saved || event.detail === 0) return;
+    const elapsed = event.timeStamp - saved.time;
+    const distance = Math.max(Math.abs(event.clientX - saved.x), Math.abs(event.clientY - saved.y));
+    if (elapsed >= 0 && elapsed < 280 && distance <= 12) {
       event.preventDefault();
       event.stopPropagation();
     }

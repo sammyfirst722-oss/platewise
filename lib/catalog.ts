@@ -37,7 +37,7 @@ function rank(index: Entry[], input: string, strict: boolean) {
   return index.flatMap((entry) => {
     let hits = 0;
     for (const word of words) if (entry.tokens.has(word)) hits++;
-    const phrase = (" " + entry.name + " ").includes(" " + query + " ");
+    const phrase = (" " + entry.name + " ").includes(" " + query + " ") || (!strict && words.length === 1 && entry.first === anchor);
     const piece = !strict && words.length === 1 && (" " + entry.name).includes(" " + query);
     if (strict && (hits !== words.length || !entry.tokens.has(anchor))) return [];
     if (!hits && !piece) return [];

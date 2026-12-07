@@ -7,7 +7,9 @@ export async function POST(request: Request) {
   const reply = (body: object, status = 200) =>
     Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
   const origin = request.headers.get("origin");
-  if ((origin && origin !== new URL(request.url).origin) || request.headers.get("sec-fetch-site") === "cross-site") {
+  const address = new URL(request.url);
+  const host = request.headers.get("host") ?? address.host;
+  if ((origin && origin !== address.protocol + "//" + host) || request.headers.get("sec-fetch-site") === "cross-site") {
     return reply({ code: "origin" }, 403);
   }
   const type = request.headers.get("content-type")?.split(";")[0];
