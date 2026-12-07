@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { Camera, ChartNoAxesColumnIncreasing, House, SlidersHorizontal } from "lucide-react";
 import { changeJournal, clearJournal, setDraftItems, useJournal, type Draft, type Journal } from "@/lib/journal";
 import { dayKey, displayName, itemNutrition, newItem, type Food, type FoodItem, type Meal, type ScanResult } from "@/lib/nutrition";
+import { cloneMealItems, latestMealBefore, recentFoods } from "@/lib/recent";
 import { GoalsPage } from "./goals";
 import { ItemEditor } from "./item-editor";
 import { PhotoIntake, Review } from "./scan-view";
@@ -105,7 +106,14 @@ export function Platewise() {
   }
 
   function navigate(next: View, date?: string) {
-    if (next !== "Scan") closeCamera();
+    if (next !== "Scan") {
+      closeCamera();
+      if (draft && draft.items.length === 0 && !draft.revising) {
+        write((current) => current.draft?.id === draft.id && !current.draft.items.length && !current.draft.revising
+          ? { ...current, draft: null }
+          : current);
+      }
+    }
     if (next === "Today") setDay(date ?? dayKey());
     setSearch(null);
     setEditor(null);
@@ -216,8 +224,16 @@ export function Platewise() {
   function endSearch() {
     const previous = search?.item;
     setSearch(null);
-    if (previous) setEditor(previous);
-    else focusPage();
+    if (previous) {
+      setEditor(previous);
+      return;
+    }
+    if (draft && draft.items.length === 0 && !draft.revising) {
+      write((current) => current.draft?.id === draft.id && !current.draft.items.length && !current.draft.revising
+        ? { ...current, draft: null }
+        : current);
+    }
+    focusPage();
   }
 
   function selectFood(food: Food | null) {
@@ -227,6 +243,19 @@ export function Platewise() {
     const replaced = base ? { ...item, id: base.id, grams: base.grams, name: food ? displayName(food[1]) : base.name } : item;
     setSearch(null);
     setEditor(replaced);
+  }
+
+  function selectRecent(item: FoodItem) {
+    if (!search) return;
+    const base = search.item;
+    const copied: FoodItem = {
+      ...item,
+      id: base ? base.id : crypto.randomUUID(),
+      override: item.override ? { ...item.override } : null,
+      uncertain: false,
+    };
+    setSearch(null);
+    setEditor(copied);
   }
 
   function changeItems(update: (items: FoodItem[]) => FoodItem[]) {
@@ -261,12 +290,14 @@ export function Platewise() {
     if (!draft) return;
     const expectedId = draft.id;
     let saved = false;
+    let savedDraft: Draft = draft;
     let previous: Meal | undefined;
     let savedVersion = "";
     const updated = write((current) => {
       const latest = current.draft;
       if (latest?.id !== expectedId || !latest.items.length || latest.items.some((item) => item.uncertain || !itemNutrition(item))) return current;
       previous = current.meals.find((meal) => meal.id === expectedId);
+      savedDraft = latest;
       const meal: Meal = { id: latest.id, day: latest.day, kind: latest.kind, items: latest.items, time: previous?.time ?? time, origin: latest.origin };
       savedVersion = JSON.stringify(meal);
       saved = true;
@@ -276,26 +307,44 @@ export function Platewise() {
     saveClick.current = event.detail > 0 ? { time: event.timeStamp, x: event.clientX, y: event.clientY } : null;
     setSelected(null);
     setScanError("");
-    navigate("Today", draft.day);
+    navigate("Today", savedDraft.day);
     notify("Saved to your meal log", () => {
       let undone = false;
+      let blockedByDraft = false;
       const updated = write((current) => {
         if (JSON.stringify(current.meals.find((meal) => meal.id === expectedId)) !== savedVersion) return current;
+        if (current.draft && current.draft.id !== expectedId && current.draft.items.length > 0) {
+          blockedByDraft = true;
+          return current;
+        }
         undone = true;
         return { ...current, meals: [...current.meals.filter((meal) => meal.id !== expectedId), ...(previous ? [previous] : [])],
-          draft: current.draft ?? draft };
+          draft: savedDraft };
       });
       if (!updated) return;
       if (undone) navigate("Scan");
-      notify(undone ? "Save undone" : "This meal has already changed.");
+      notify(undone ? "Save undone" : blockedByDraft ? "Finish your open draft before undoing." : "This meal has already changed.");
     });
   }
 
   function editMeal(meal: Meal) {
-    if (draft && (!draft.revising || draft.id !== meal.id)) { setConfirm(meal); return; }
-    if (!draft && !write((current) => ({ ...current, draft: { ...meal, revising: true } }))) return;
+    if (draft && (draft.revising || draft.items.length > 0) && (!draft.revising || draft.id !== meal.id)) { setConfirm(meal); return; }
+    if ((!draft || (!draft.revising && draft.items.length === 0)) && !write((current) => ({ ...current, draft: { ...meal, revising: true } }))) return;
     setSelected(null);
     navigate("Scan");
+  }
+
+  function duplicateMeal(meal: Meal) {
+    const today = dayKey();
+    const copy: Draft = { id: crypto.randomUUID(), day: today, kind: meal.kind, origin: "manual", items: cloneMealItems(meal.items), revising: false };
+    if (!write((current) => ({ ...current, draft: copy }))) return;
+    setSelected(null);
+    setSearch(null);
+    setEditor(null);
+    setDay(today);
+    setView("Scan");
+    focusPage();
+    notify("Meal copied to draft");
   }
 
   function confirmDraftAction() {
@@ -350,17 +399,20 @@ export function Platewise() {
     <main className="main" id="main" ref={main} tabIndex={-1}>
       {storageError && <Notice error>{storageError}</Notice>}
       {!journal ? <p role="status">Opening your food log…</p> : <>
-        {view === "Today" && <Today day={day} meals={journal.meals} goals={journal.goals} onDay={setDay}
-          onScan={() => navigate("Scan")} onSearch={() => startSearch()} onGoals={() => navigate("Goals")} onEdit={editMeal} />}
+        {view === "Today" && <Today day={day} meals={journal.meals} goals={journal.goals}
+          repeatMeal={!draft || draft.items.length === 0 ? latestMealBefore(journal.meals, day) : null}
+          onDay={setDay} onScan={() => navigate("Scan")} onSearch={() => startSearch()} onGoals={() => navigate("Goals")}
+          onEdit={editMeal} onRepeat={duplicateMeal} />}
         {view === "History" && <History meals={journal.meals} onDay={(date) => navigate("Today", date)} onLog={() => navigate("Today")} />}
         {view === "Goals" && <GoalsPage goals={journal.goals} count={journal.meals.length} onDelete={deleteData}
           onSave={(goals) => { if (write((current) => ({ ...current, goals }))) notify("Goals saved"); }} />}
         {view === "Scan" && (search
           ? <FoodSearch foods={foods} unavailable={catalogError} retry={fetchCatalog} initial={search.item?.name ?? ""}
-            replacement={Boolean(search.item)} onSelect={selectFood} onCustom={() => selectFood(null)} onClose={endSearch} />
+            replacement={Boolean(search.item)} recent={recentFoods(journal.meals)} onSelect={selectFood} onRecent={selectRecent} onCustom={() => selectFood(null)} onClose={endSearch} />
           : draft ? <Review draft={draft} preview={draft.origin === "photo" && !draft.revising ? selected?.url ?? null : null}
             onEdit={setEditor} onRemove={removeFood} onKind={(kind) => write((current) => current.draft?.id === draft.id ? { ...current, draft: { ...current.draft, kind } } : current)}
-            onAdd={() => startSearch()} onSave={saveMeal} onDiscard={() => setConfirm("discard")} onDelete={() => setConfirm("delete")} />
+            onAdd={() => startSearch()} onSave={saveMeal} onDiscard={() => setConfirm("discard")} onDelete={() => setConfirm("delete")}
+            onDuplicate={() => duplicateMeal({ id: draft.id, day: draft.day, time: Date.now(), kind: draft.kind, items: draft.items, origin: draft.origin })} />
           : <PhotoIntake preview={selected?.url ?? null} stream={stream} phase={phase} error={scanError}
             onTake={() => void openCamera()} onCapture={capturePhoto} onChoose={choosePhoto} onScan={() => void startScan()}
             onCancel={() => cancelScan()} onCloseCamera={closeCamera} onSearch={() => startSearch()} />)}
@@ -373,6 +425,6 @@ export function Platewise() {
       <div className="dialog-actions"><button className="button secondary" onClick={() => setConfirm(null)}>{confirm === "delete" ? "Keep meal" : "Keep draft"}</button>
         <button className="button danger" onClick={confirmDraftAction}>{confirm === "delete" ? "Delete meal" : typeof confirm === "object" ? "Discard and edit meal" : "Discard draft"}</button></div>
     </Dialog>}
-    <Toast message={toast?.message ?? ""} undo={toast?.undo} />
+    <Toast message={toast?.message ?? ""} undo={toast?.undo} onDismiss={() => setToast(null)} />
   </div>;
 }

@@ -12,7 +12,7 @@ export async function POST(request: Request) {
   if ((origin && origin !== address.protocol + "//" + host) || request.headers.get("sec-fetch-site") === "cross-site") {
     return reply({ code: "origin" }, 403);
   }
-  const type = request.headers.get("content-type")?.split(";")[0];
+  const type = request.headers.get("content-type")?.split(";")[0]?.trim().toLowerCase();
   if (!type || !["image/jpeg", "image/png", "image/webp", "image/avif", "image/gif", "image/heic", "image/heif", "application/octet-stream"].includes(type)) {
     return reply({ code: "format" }, 415);
   }

@@ -7,17 +7,27 @@ import { Dialog } from "./ui";
 
 export function GoalsPage({ goals, count, onSave, onDelete }: { goals: Goals; count: number; onSave: (goals: Goals) => void; onDelete: () => void }) {
   const [confirm, setConfirm] = useState(false);
+  const [draftGoals, setDraftGoals] = useState<Record<(typeof metrics)[number], string>>(() =>
+    Object.fromEntries(metrics.map((metric) => [metric, goals[metric]?.toString() ?? ""])) as Record<(typeof metrics)[number], string>);
+  const [prevGoals, setPrevGoals] = useState(goals);
+  if (goals !== prevGoals) {
+    setPrevGoals(goals);
+    setDraftGoals(Object.fromEntries(metrics.map((metric) => [metric, goals[metric]?.toString() ?? ""])) as Record<(typeof metrics)[number], string>);
+  }
   return <section className="narrow page-section">
     <h1>Goals</h1><p className="lead">Set daily targets to compare with your meal log. Leave any field blank to skip it.</p>
     <form className="edit-form card goals-card" onSubmit={(event) => {
       event.preventDefault();
-      const form = new FormData(event.currentTarget);
-      onSave(Object.fromEntries(metrics.map((metric) => [metric, form.get(metric) ? Number(form.get(metric)) : null])) as Goals);
+      onSave(Object.fromEntries(metrics.map((metric) => {
+        const raw = draftGoals[metric].trim();
+        const num = raw ? Number(raw) : null;
+        return [metric, num && Number.isFinite(num) && num > 0 ? num : null];
+      })) as Goals);
     }}>
       <fieldset className="nutrition-fields"><legend>Daily targets</legend>
         {metrics.map((metric) => <label className="field" key={metric}><span>{labels[metric]} ({units[metric]})</span>
           <input name={metric} type="number" inputMode="numeric" min="1" max={metric === "kcal" ? "50000" : "5000"} step="1"
-            defaultValue={goals[metric] ?? ""} />
+            value={draftGoals[metric]} onChange={(event) => setDraftGoals((current) => ({ ...current, [metric]: event.target.value }))} />
         </label>)}
       </fieldset>
       <button className="button primary left" type="submit">Save goals</button>

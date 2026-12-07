@@ -43,7 +43,7 @@ self.addEventListener("fetch", (event) => {
       if (response.ok && response.type === "basic") await cache.put(request, response.clone());
       return response;
     } catch {
-      return await cache.match(request) ?? Response.error();
+      return await cache.match(request, { ignoreSearch: true }) ?? Response.error();
     }
   })());
 });

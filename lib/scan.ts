@@ -110,7 +110,7 @@ export async function scanPhoto(bytes: Buffer, signal: AbortSignal): Promise<Sca
   const foods = await getCatalog();
   const visibleFoods = new Map<string, ScanResult["items"][number]>();
   for (const item of vision.data.items) {
-    const food = item.uncertain ? null : matchFood(foods, item.name);
+    const food = matchFood(foods, item.name);
     const key = food ? "fdc:" + food[0] : item.name.toLowerCase();
     const existing = visibleFoods.get(key);
     if (existing) {

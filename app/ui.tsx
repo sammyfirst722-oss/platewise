@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
-import { ArrowDownRight, Check, CircleAlert, Leaf, Utensils } from "lucide-react";
+import { ArrowDownRight, Check, CircleAlert, Leaf, Utensils, X } from "lucide-react";
 import { decimal, labels, metrics, units, whole, type Goals, type Nutrients } from "@/lib/nutrition";
 
 export function Brand() {
@@ -12,11 +12,13 @@ export function MacroStrip({ values, goals, simple = false }: { values: Nutrient
   return <div className={"macro-strip" + (simple ? " simple" : "")}>
     {metrics.slice(1).map((metric) => {
       const target = goals?.[metric];
+      const hasTarget = target != null && target > 0;
+      const diff = hasTarget ? Math.round(target - values[metric]) : 0;
       return <div className={"macro " + metric} key={metric}>
         <span className="macro-label"><span aria-hidden="true" />{labels[metric]}</span>
         <strong>{decimal(values[metric])}<small> {units[metric]}</small></strong>
-        {target && <><progress value={Math.min(values[metric], target)} max={target} aria-label={labels[metric] + " goal"} />
-          <small className="muted">of {whole(target)} g</small></>}
+        {hasTarget && <><progress value={Math.min(values[metric], target)} max={target} aria-label={labels[metric] + " goal"} />
+          <small className="muted">{diff >= 0 ? whole(diff) + " g left" : whole(-diff) + " g over"} · {whole(target)} g</small></>}
       </div>;
     })}
   </div>;
@@ -53,8 +55,9 @@ export function Notice({ children, error = false }: { children: ReactNode; error
   </div>;
 }
 
-export function Toast({ message, undo }: { message: string; undo?: () => void }) {
+export function Toast({ message, undo, onDismiss }: { message: string; undo?: () => void; onDismiss?: () => void }) {
   if (!message) return null;
   return <div className="toast"><span role="status"><Check aria-hidden="true" size={17} />{message}</span>
-    {undo && <button className="undo" type="button" onClick={undo}>Undo</button>}</div>;
+    {undo && <button className="undo" type="button" onClick={undo}>Undo</button>}
+    {onDismiss && <button className="toast-close" type="button" onClick={onDismiss} aria-label="Dismiss message"><X aria-hidden="true" size={16} /></button>}</div>;
 }

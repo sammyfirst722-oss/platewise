@@ -51,9 +51,9 @@ export function PhotoIntake({ preview, stream, phase, error, onTake, onCapture, 
   </section>;
 }
 
-export function Review({ draft, preview, onEdit, onRemove, onKind, onAdd, onSave, onDiscard, onDelete }:
+export function Review({ draft, preview, onEdit, onRemove, onKind, onAdd, onSave, onDiscard, onDelete, onDuplicate }:
   { draft: Draft; preview: string | null; onEdit: (item: FoodItem) => void; onRemove: (item: FoodItem) => void;
-    onKind: (kind: string) => void; onAdd: () => void; onSave: (event: MouseEvent<HTMLButtonElement>, time: number) => void; onDiscard: () => void; onDelete: () => void }) {
+    onKind: (kind: string) => void; onAdd: () => void; onSave: (event: MouseEvent<HTMLButtonElement>, time: number) => void; onDiscard: () => void; onDelete: () => void; onDuplicate?: () => void }) {
   const uncertain = draft.items.some((item) => item.uncertain || !itemNutrition(item));
   const hasValues = draft.items.some((item) => itemNutrition(item));
   const summary = totals(draft.items);
@@ -92,6 +92,7 @@ export function Review({ draft, preview, onEdit, onRemove, onKind, onAdd, onSave
       <button className="button primary" disabled={uncertain || draft.items.length === 0} onClick={(event) => onSave(event, Date.now())}>{draft.revising ? "Save changes" : "Save to log"}</button>
     </div>
     <div className="review-other"><button className="text-button" onClick={onDiscard}>{draft.revising ? "Cancel changes" : "Discard draft"}</button>
+      {draft.revising && onDuplicate && <button className="text-button" onClick={onDuplicate}>Log again today</button>}
       {draft.revising && <button className="text-button danger-text" onClick={onDelete}>Delete meal</button>}</div>
   </section>;
 }
