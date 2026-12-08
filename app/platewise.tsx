@@ -23,7 +23,7 @@ const uploadErrors: Record<string, string> = {
   unclear: "The meal is hard to see. Use more light, hold still, and take another photo or search for the food.",
   non_food: "No food was found. Frame a meal or search for the food.",
   busy: "Another scan is running. Try again in a moment or search for the food.",
-  unavailable: "The local scanner is unavailable. Check that Ollama is running, then try again or search for the food.",
+  unavailable: "The meal scanner is unavailable. Try again in a moment or search for the food.",
   invalid_result: "The scanner couldn’t read this meal. Try another photo or search for the food.",
   timeout: "The scan took too long. Try a simpler photo or search for the food.",
   offline: "The scanner can’t be reached. Check your connection to Platewise or search for the food.",

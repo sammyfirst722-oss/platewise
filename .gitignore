@@ -1,4 +1,8 @@
 .env*
+!.env.example
+*.keystore
+*.jks
+*-keystore-info.txt
 node_modules/
 .next/
 .local/

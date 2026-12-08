@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { ShieldCheck, Trash2 } from "lucide-react";
 import { labels, metrics, units, type Goals } from "@/lib/nutrition";
 import { Dialog } from "./ui";
@@ -34,7 +35,7 @@ export function GoalsPage({ goals, count, onSave, onDelete }: { goals: Goals; co
     </form>
     <section className="settings-data" aria-labelledby="data-title">
       <h2 id="data-title"><ShieldCheck size={22} aria-hidden="true" /> Your data</h2>
-      <p>Meals, drafts and goals are saved in this browser. The local model reads your photo without sending it to an outside service. Platewise keeps the photo only while you’re using it.</p>
+      <p>Meals, drafts and goals are saved on this device in your browser. Meal photos are sent only when you tap Scan photo to identify foods, and aren’t stored by Platewise. <Link href="/privacy">Privacy Policy</Link></p>
       <button className="button danger-outline" onClick={() => setConfirm(true)}><Trash2 size={17} aria-hidden="true" /> Delete my data</button>
     </section>
     {confirm && <Dialog title="Delete all Platewise data?" onClose={() => setConfirm(false)}>

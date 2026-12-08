@@ -32,7 +32,7 @@ export function PhotoIntake({ preview, stream, phase, error, onTake, onCapture, 
     {error && <Notice error>{error}</Notice>}
     {phase === "scanning" ? <>
       <div className="scan-status" role="status"><span className="spinner" aria-hidden="true" />
-        <div><strong>Reading your photo…</strong><p>This can take a minute on this computer. You can leave this screen while it runs.</p></div>
+        <div><strong>Reading your photo…</strong><p>Usually finishes in a few seconds. You can leave this screen while it runs.</p></div>
       </div>
       <div className="scan-actions"><button className="button secondary" onClick={onCancel}>Cancel scan</button></div>
     </> : <div className="scan-actions">
@@ -47,7 +47,7 @@ export function PhotoIntake({ preview, stream, phase, error, onTake, onCapture, 
       </>}
     </div>}
     <button className="text-button manual-link" onClick={onSearch}><Search size={17} aria-hidden="true" /> Search food instead</button>
-    <p className="fine privacy-note">Photos are read by the local model and aren’t saved in your food log.</p>
+    <p className="fine privacy-note">Photos are used only to identify foods for this scan and aren’t saved in your food log.</p>
   </section>;
 }
 

@@ -1,26 +1,35 @@
-import { maxPhotoBytes, scanPhoto, ScanError } from "@/lib/scan";
+import { maxPhotoBytes, resolveScanProvider, scanPhoto, ScanError } from "@/lib/scan";
 
 export const runtime = "nodejs";
-let active = false;
+export const maxDuration = 60;
+let activeLocalScan = false;
+
+function sameOrigin(request: Request) {
+  const origin = request.headers.get("origin");
+  if (request.headers.get("sec-fetch-site") === "cross-site") return false;
+  if (!origin) return true;
+  const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? new URL(request.url).host;
+  try {
+    return new URL(origin).host === host;
+  } catch {
+    return false;
+  }
+}
 
 export async function POST(request: Request) {
   const reply = (body: object, status = 200) =>
     Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
-  const origin = request.headers.get("origin");
-  const address = new URL(request.url);
-  const host = request.headers.get("host") ?? address.host;
-  if ((origin && origin !== address.protocol + "//" + host) || request.headers.get("sec-fetch-site") === "cross-site") {
-    return reply({ code: "origin" }, 403);
-  }
+  if (!sameOrigin(request)) return reply({ code: "origin" }, 403);
   const type = request.headers.get("content-type")?.split(";")[0]?.trim().toLowerCase();
   if (!type || !["image/jpeg", "image/png", "image/webp", "image/avif", "image/gif", "image/heic", "image/heif", "application/octet-stream"].includes(type)) {
     return reply({ code: "format" }, 415);
   }
   if (Number(request.headers.get("content-length")) > maxPhotoBytes) return reply({ code: "size" }, 413);
   if (!request.body) return reply({ code: "format" }, 415);
-  if (active) return reply({ code: "busy" }, 429);
+  const singleFlight = resolveScanProvider() === "ollama";
+  if (singleFlight && activeLocalScan) return reply({ code: "busy" }, 429);
 
-  active = true;
+  if (singleFlight) activeLocalScan = true;
   try {
     const reader = request.body.getReader();
     const chunks: Uint8Array[] = [];
@@ -43,6 +52,6 @@ export async function POST(request: Request) {
     if (error instanceof Error && error.name === "TimeoutError") return reply({ code: "timeout" }, 504);
     return reply({ code: "unavailable" }, 503);
   } finally {
-    active = false;
+    if (singleFlight) activeLocalScan = false;
   }
 }

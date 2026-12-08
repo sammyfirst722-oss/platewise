@@ -119,7 +119,7 @@ test("browser handles camera unavailable, a blurry photo, API failure and real o
   await chooser.setInputFiles(photo);
   await page.route("**/api/scan", (route) => route.fulfill({ status: 503, json: { code: "unavailable" } }));
   await page.getByRole("button", { name: "Scan photo" }).click();
-  await expect(alert(page)).toContainText("The local scanner is unavailable");
+  await expect(alert(page)).toContainText("The meal scanner is unavailable");
   await page.unroute("**/api/scan");
   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
   await page.waitForFunction(async () => (await caches.match("/foods.json")) !== undefined);
@@ -197,6 +197,16 @@ test("cancel a pending scan and keep the selected photo", async ({ page }) => {
   await expect(page.getByRole("img", { name: "Your selected meal photo" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Scan photo" })).toBeEnabled();
   await expect(page.getByRole("status").filter({ hasText: "Scan canceled" })).toBeVisible();
+});
+
+test("privacy policy route is linked from Goals and passes accessibility", async ({ page }) => {
+  await page.goto("/");
+  await nav(page, "Goals").click();
+  await page.getByRole("link", { name: "Privacy Policy" }).click();
+  await expect(heading(page, "Privacy Policy")).toBeVisible();
+  await axe(page);
+  await page.getByRole("link", { name: "Back to Platewise" }).click();
+  await expect(heading(page, "Today")).toBeVisible();
 });
 
 test("real photo to corrected meal, with actual AI response and USDA source", async ({ page }) => {
