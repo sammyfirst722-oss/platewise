@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.platewise_sammy.twa",
+      "sha256_cert_fingerprints": [
+        "65:38:D5:E8:53:F0:DA:C8:62:C6:73:BB:DD:12:A8:BD:38:25:F0:3C:B4:E1:9B:AC:5B:0B:2B:08:BF:63:E8:61"
+      ]
+    }
+  }
+]
